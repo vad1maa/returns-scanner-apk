@@ -1,6 +1,6 @@
 # Returns Scanner (Android)
 
-**Download the APK:** [returns-scanner.apk](https://github.com/vad1maa/returns-scanner-apk/releases/download/v0.1.0/returns-scanner.apk)
+**Download the APK:** [returns-scanner.apk](https://github.com/vad1maa/returns-scanner-apk/releases/download/v0.1.1/returns-scanner.apk)
 (open it on an Android phone and allow "install unknown apps" for your browser or file manager when asked; the build is debug-signed).
 
 
