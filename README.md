@@ -1,6 +1,9 @@
 # Returns Scanner (Android)
 
-**Download the APK:** [returns-scanner.apk](https://github.com/vad1maa/returns-scanner-apk/releases/download/v0.1.1/returns-scanner.apk)
+**Download the latest APK (permanent link):** [returns-scanner.apk](https://github.com/vad1maa/returns-scanner-apk/releases/latest/download/returns-scanner.apk)
+
+Current version: 0.1.2. Earlier versions are on the [releases page](https://github.com/vad1maa/returns-scanner-apk/releases).
+
 (open it on an Android phone and allow "install unknown apps" for your browser or file manager when asked; the build is debug-signed).
 
 
@@ -33,8 +36,12 @@ Choose the region (EU, EU-SHOW or AM) and sign in with your PULPO username and p
 - Each item shows where it goes: **Now** is the position that holds it in the zone, **Last** is its last position from the stock
   history (with the date), and "No history in this zone" means it will stay in the return position.
 - If a product has several positions in the zone, choose one in the dropdown on its card.
+- If several products share the scanned barcode, the app lists them with name, SKU, article number and stock. Tap the one you
+  are holding, or cancel. It asks on every scan of that barcode, and other scans don't count while the list is open.
 
 <img src="screenshots/3-scan.jpg" width="260" alt="Scan screen">
+
+<img src="screenshots/6-shared-barcode.jpg" width="260" alt="Choosing between products that share a barcode">
 
 ## 4. Review
 Press **Done, review tasks**. The app lists the tasks it will create (one per row and aisle) and the items that stay behind.
